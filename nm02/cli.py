@@ -21,11 +21,11 @@ from .policy import Candidate, select
 ROOT = Path(__file__).resolve().parents[1]
 MODEL_REPO = "bartowski/Qwen_Qwen3-0.6B-GGUF"
 FILES = {
-    "BF16": "Qwen3-0.6B-bf16.gguf",
-    "Q8_0": "Qwen3-0.6B-Q8_0.gguf",
-    "Q5_K_M": "Qwen3-0.6B-Q5_K_M.gguf",
-    "Q4_K_M": "Qwen3-0.6B-Q4_K_M.gguf",
-    "Q3_K_M": "Qwen3-0.6B-Q3_K_M.gguf",
+    "BF16": "Qwen_Qwen3-0.6B-bf16.gguf",
+    "Q8_0": "Qwen_Qwen3-0.6B-Q8_0.gguf",
+    "Q5_K_M": "Qwen_Qwen3-0.6B-Q5_K_M.gguf",
+    "Q4_K_M": "Qwen_Qwen3-0.6B-Q4_K_M.gguf",
+    "Q3_K_M": "Qwen_Qwen3-0.6B-Q3_K_M.gguf",
 }
 # llama.cpp b9222: pinned upstream release, not a custom patch.
 LLAMA_REF = "b9222"
