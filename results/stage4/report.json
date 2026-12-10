@@ -1,0 +1,386 @@
+{
+  "median_tokens_per_second": {
+    "stock": 25.05420271234058,
+    "unfused": 19.61611219396137,
+    "fused": 19.74124514566252
+  },
+  "fused_over_unfused": 1.0063790903347134,
+  "fused_over_stock": 0.787941463247556,
+  "generated_text_equal": true,
+  "layers": [
+    0,
+    9,
+    18,
+    27
+  ],
+  "threads": 4,
+  "affinity": [
+    30,
+    34,
+    37,
+    38
+  ],
+  "binary_sha256": "4ec47616366d938d2a8f342937f9940d52f3e8238fcf37ea3603aaffe01910b3",
+  "rows": [
+    {
+      "trial": 0,
+      "mode": "stock",
+      "tokens_per_second": 25.05420271234058,
+      "cases": [
+        {
+          "case": "0",
+          "condition": "idle",
+          "prefix": 8,
+          "prefill_us": 101510.256,
+          "ttft_us": 101817.036,
+          "decode_steps": 32.0,
+          "decode_us": 1256740.59,
+          "step_p50_us": 39144.559,
+          "step_p95_us": 40302.404,
+          "peak_rss_bytes": 817446912.0,
+          "monitor_us": 0.0,
+          "scored": 0.0,
+          "nll": 0.0,
+          "text_hex": ""
+        },
+        {
+          "case": "1",
+          "condition": "idle",
+          "prefix": 9,
+          "prefill_us": 119803.092,
+          "ttft_us": 120109.873,
+          "decode_steps": 32.0,
+          "decode_us": 1297721.06,
+          "step_p50_us": 39445.262,
+          "step_p95_us": 47027.509,
+          "peak_rss_bytes": 817602560.0,
+          "monitor_us": 0.0,
+          "scored": 0.0,
+          "nll": 0.0,
+          "text_hex": ""
+        }
+      ],
+      "projection_traces": 0
+    },
+    {
+      "trial": 0,
+      "mode": "unfused",
+      "tokens_per_second": 19.446411764661022,
+      "cases": [
+        {
+          "case": "0",
+          "condition": "idle",
+          "prefix": 8,
+          "prefill_us": 188235.754,
+          "ttft_us": 188542.793,
+          "decode_steps": 32.0,
+          "decode_us": 1635691.07,
+          "step_p50_us": 50698.441,
+          "step_p95_us": 54649.514,
+          "peak_rss_bytes": 606507008.0,
+          "monitor_us": 0.0,
+          "scored": 0.0,
+          "nll": 0.0,
+          "text_hex": ""
+        },
+        {
+          "case": "1",
+          "condition": "idle",
+          "prefix": 9,
+          "prefill_us": 208700.636,
+          "ttft_us": 209007.7,
+          "decode_steps": 32.0,
+          "decode_us": 1655404.52,
+          "step_p50_us": 50761.908,
+          "step_p95_us": 56653.331,
+          "peak_rss_bytes": 606564352.0,
+          "monitor_us": 0.0,
+          "scored": 0.0,
+          "nll": 0.0,
+          "text_hex": ""
+        }
+      ],
+      "projection_traces": 512
+    },
+    {
+      "trial": 0,
+      "mode": "fused",
+      "tokens_per_second": 19.651797175275238,
+      "cases": [
+        {
+          "case": "0",
+          "condition": "idle",
+          "prefix": 8,
+          "prefill_us": 183480.051,
+          "ttft_us": 183787.385,
+          "decode_steps": 32.0,
+          "decode_us": 1619080.56,
+          "step_p50_us": 50561.158,
+          "step_p95_us": 51995.067,
+          "peak_rss_bytes": 606486528.0,
+          "monitor_us": 0.0,
+          "scored": 0.0,
+          "nll": 0.0,
+          "text_hex": ""
+        },
+        {
+          "case": "1",
+          "condition": "idle",
+          "prefix": 9,
+          "prefill_us": 222327.604,
+          "ttft_us": 222634.915,
+          "decode_steps": 32.0,
+          "decode_us": 1637619.04,
+          "step_p50_us": 50772.55,
+          "step_p95_us": 55171.555,
+          "peak_rss_bytes": 606556160.0,
+          "monitor_us": 0.0,
+          "scored": 0.0,
+          "nll": 0.0,
+          "text_hex": ""
+        }
+      ],
+      "projection_traces": 512
+    },
+    {
+      "trial": 1,
+      "mode": "fused",
+      "tokens_per_second": 19.74124514566252,
+      "cases": [
+        {
+          "case": "0",
+          "condition": "idle",
+          "prefix": 8,
+          "prefill_us": 190801.039,
+          "ttft_us": 191108.219,
+          "decode_steps": 32.0,
+          "decode_us": 1624181.15,
+          "step_p50_us": 50478.25,
+          "step_p95_us": 53446.554,
+          "peak_rss_bytes": 606601216.0,
+          "monitor_us": 0.0,
+          "scored": 0.0,
+          "nll": 0.0,
+          "text_hex": ""
+        },
+        {
+          "case": "1",
+          "condition": "idle",
+          "prefix": 9,
+          "prefill_us": 206605.459,
+          "ttft_us": 206912.595,
+          "decode_steps": 32.0,
+          "decode_us": 1617762.28,
+          "step_p50_us": 50488.139,
+          "step_p95_us": 51726.904,
+          "peak_rss_bytes": 606670848.0,
+          "monitor_us": 0.0,
+          "scored": 0.0,
+          "nll": 0.0,
+          "text_hex": ""
+        }
+      ],
+      "projection_traces": 512
+    },
+    {
+      "trial": 1,
+      "mode": "unfused",
+      "tokens_per_second": 19.61611219396137,
+      "cases": [
+        {
+          "case": "0",
+          "condition": "idle",
+          "prefix": 8,
+          "prefill_us": 191173.914,
+          "ttft_us": 191480.759,
+          "decode_steps": 32.0,
+          "decode_us": 1628219.95,
+          "step_p50_us": 50860.643,
+          "step_p95_us": 52789.393,
+          "peak_rss_bytes": 606515200.0,
+          "monitor_us": 0.0,
+          "scored": 0.0,
+          "nll": 0.0,
+          "text_hex": ""
+        },
+        {
+          "case": "1",
+          "condition": "idle",
+          "prefix": 9,
+          "prefill_us": 213435.557,
+          "ttft_us": 213742.657,
+          "decode_steps": 32.0,
+          "decode_us": 1634404.13,
+          "step_p50_us": 50739.213,
+          "step_p95_us": 52384.158,
+          "peak_rss_bytes": 606572544.0,
+          "monitor_us": 0.0,
+          "scored": 0.0,
+          "nll": 0.0,
+          "text_hex": ""
+        }
+      ],
+      "projection_traces": 512
+    },
+    {
+      "trial": 1,
+      "mode": "stock",
+      "tokens_per_second": 25.193013914259044,
+      "cases": [
+        {
+          "case": "0",
+          "condition": "idle",
+          "prefix": 8,
+          "prefill_us": 97521.729,
+          "ttft_us": 97828.578,
+          "decode_steps": 32.0,
+          "decode_us": 1254123.87,
+          "step_p50_us": 39173.149,
+          "step_p95_us": 39988.544,
+          "peak_rss_bytes": 817758208.0,
+          "monitor_us": 0.0,
+          "scored": 0.0,
+          "nll": 0.0,
+          "text_hex": ""
+        },
+        {
+          "case": "1",
+          "condition": "idle",
+          "prefix": 9,
+          "prefill_us": 107546.206,
+          "ttft_us": 107862.72,
+          "decode_steps": 32.0,
+          "decode_us": 1286262.93,
+          "step_p50_us": 39259.275,
+          "step_p95_us": 42876.891,
+          "peak_rss_bytes": 817876992.0,
+          "monitor_us": 0.0,
+          "scored": 0.0,
+          "nll": 0.0,
+          "text_hex": ""
+        }
+      ],
+      "projection_traces": 0
+    },
+    {
+      "trial": 2,
+      "mode": "stock",
+      "tokens_per_second": 24.962178788828535,
+      "cases": [
+        {
+          "case": "0",
+          "condition": "idle",
+          "prefix": 8,
+          "prefill_us": 98212.534,
+          "ttft_us": 98520.368,
+          "decode_steps": 32.0,
+          "decode_us": 1268778.81,
+          "step_p50_us": 39243.166,
+          "step_p95_us": 42901.54,
+          "peak_rss_bytes": 817692672.0,
+          "monitor_us": 0.0,
+          "scored": 0.0,
+          "nll": 0.0,
+          "text_hex": ""
+        },
+        {
+          "case": "1",
+          "condition": "idle",
+          "prefix": 9,
+          "prefill_us": 108831.624,
+          "ttft_us": 109138.853,
+          "decode_steps": 32.0,
+          "decode_us": 1295099.95,
+          "step_p50_us": 39229.953,
+          "step_p95_us": 46333.431,
+          "peak_rss_bytes": 817811456.0,
+          "monitor_us": 0.0,
+          "scored": 0.0,
+          "nll": 0.0,
+          "text_hex": ""
+        }
+      ],
+      "projection_traces": 0
+    },
+    {
+      "trial": 2,
+      "mode": "unfused",
+      "tokens_per_second": 19.69101202371653,
+      "cases": [
+        {
+          "case": "0",
+          "condition": "idle",
+          "prefix": 8,
+          "prefill_us": 189855.821,
+          "ttft_us": 190163.271,
+          "decode_steps": 32.0,
+          "decode_us": 1627633.29,
+          "step_p50_us": 50649.412,
+          "step_p95_us": 52083.158,
+          "peak_rss_bytes": 606531584.0,
+          "monitor_us": 0.0,
+          "scored": 0.0,
+          "nll": 0.0,
+          "text_hex": ""
+        },
+        {
+          "case": "1",
+          "condition": "idle",
+          "prefix": 9,
+          "prefill_us": 210299.214,
+          "ttft_us": 210606.905,
+          "decode_steps": 32.0,
+          "decode_us": 1622580.56,
+          "step_p50_us": 50642.525,
+          "step_p95_us": 51979.601,
+          "peak_rss_bytes": 606588928.0,
+          "monitor_us": 0.0,
+          "scored": 0.0,
+          "nll": 0.0,
+          "text_hex": ""
+        }
+      ],
+      "projection_traces": 512
+    },
+    {
+      "trial": 2,
+      "mode": "fused",
+      "tokens_per_second": 19.77499351156199,
+      "cases": [
+        {
+          "case": "0",
+          "condition": "idle",
+          "prefix": 8,
+          "prefill_us": 227076.404,
+          "ttft_us": 227383.28,
+          "decode_steps": 32.0,
+          "decode_us": 1622581.02,
+          "step_p50_us": 50425.144,
+          "step_p95_us": 52801.013,
+          "peak_rss_bytes": 606552064.0,
+          "monitor_us": 0.0,
+          "scored": 0.0,
+          "nll": 0.0,
+          "text_hex": ""
+        },
+        {
+          "case": "1",
+          "condition": "idle",
+          "prefix": 9,
+          "prefill_us": 209287.373,
+          "ttft_us": 209594.717,
+          "decode_steps": 32.0,
+          "decode_us": 1613829.65,
+          "step_p50_us": 50401.231,
+          "step_p95_us": 51183.225,
+          "peak_rss_bytes": 606621696.0,
+          "monitor_us": 0.0,
+          "scored": 0.0,
+          "nll": 0.0,
+          "text_hex": ""
+        }
+      ],
+      "projection_traces": 512
+    }
+  ]
+}
