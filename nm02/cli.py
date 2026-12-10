@@ -70,7 +70,12 @@ def run_checked(command: list[str], *, timeout: int = 1800) -> tuple[str, float,
     return out + "\n" + err, time.monotonic() - start, peak
 
 
-def _gguf_header(path: Path) -> bytes:\n    with path.open("rb") as f:\n        return f.read(4)\n\n\ndef sha256(path: Path) -> str:
+def _gguf_header(path: Path) -> bytes:
+    with path.open("rb") as f:
+        return f.read(4)
+
+
+def sha256(path: Path) -> str:
     with path.open("rb") as stream:
         digest = hashlib.sha256()
         while chunk := stream.read(1024 * 1024):
