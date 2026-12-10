@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.deps/
+models/
+results/
+*.gguf
+
+# Local datasets and generated package metadata
+datasets/
+*.egg-info/

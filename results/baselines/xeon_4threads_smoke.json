@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "status": "complete",
+  "created_utc": "2026-12-10T18:10:04.225134+00:00",
+  "model_id": "Qwen/Qwen3-0.6B",
+  "gguf_provider": "bartowski/Qwen_Qwen3-0.6B-GGUF",
+  "llama_cpp_sha": "9a532ae4bab1b164052ce60a738f78538b421c66",
+  "cpu": {
+    "platform": "Linux-5.15.0-69-generic-x86_64-with-glibc2.31",
+    "cpu": "Intel(R) Xeon(R) CPU E7-4820 v3 @ 1.90GHz",
+    "flags": "fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid dca sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm cpuid_fault epb invpcid_single pti intel_ppin ssbd ibrs ibpb stibp tpr_shadow vnmi flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 hle avx2 smep bmi2 erms invpcid rtm cqm xsaveopt cqm_llc cqm_occup_llc dtherm arat pln pts md_clear flush_l1d",
+    "affinity": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "python": "3.12.16"
+  },
+  "threads": 4,
+  "context": 512,
+  "prompt_tokens": 128,
+  "generated_tokens": 64,
+  "repetitions": 3,
+  "corpus_sha256": "dfaea802c240eb92f003b8d7e77087cc7ea7071c68f101ad02d178e6aade41a1",
+  "results": {
+    "BF16": {
+      "ppl": 23.0757,
+      "prefill_tps": 68.219618,
+      "decode_tps": 6.643522,
+      "peak_rss_mib": 1777.19140625,
+      "artifact_mib": 1439.4259338378906,
+      "bench_s": 38.75297238500207,
+      "ppl_s": 193.31763539701933,
+      "model_sha256": "6bbe7c978ab2dab9f4e70c040ef4ad53928cacf3d24bc5dc7252aff93be92386"
+    },
+    "Q4_K_M": {
+      "ppl": 24.0639,
+      "prefill_tps": 117.438528,
+      "decode_tps": 22.219376,
+      "peak_rss_mib": 1002.76171875,
+      "artifact_mib": 461.7884826660156,
+      "bench_s": 14.574099353980273,
+      "ppl_s": 127.07386722799856,
+      "model_sha256": "9acfc1e001311f34b4252001b626f2e466d592a42065f66571bff3790d4e1b14"
+    },
+    "Q5_K_M": {
+      "ppl": 23.5606,
+      "prefill_tps": 57.006679,
+      "decode_tps": 16.753319,
+      "peak_rss_mib": 864.015625,
+      "artifact_mib": 525.8353576660156,
+      "bench_s": 21.528585437015863,
+      "ppl_s": 228.01380240599974,
+      "model_sha256": "2df7894c99ee7716f0ed3c7d454c2386a7ae976c4b0ad0e716d55399c1360648"
+    }
+  }
+}
