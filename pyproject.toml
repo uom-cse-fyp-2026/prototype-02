@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "neurominds-prototype02"
+version = "0.1.0"
+description = "Reproducible Qwen3.5 CPU inference and calibrated precision selection"
+requires-python = ">=3.10"
+
+[project.scripts]
+nm02 = "nm02.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["nm02*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
