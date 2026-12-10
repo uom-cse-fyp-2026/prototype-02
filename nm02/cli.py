@@ -19,15 +19,15 @@ import time
 from .policy import Candidate, select
 
 ROOT = Path(__file__).resolve().parents[1]
-MODEL_REPO = "bartowski/Qwen_Qwen3.5-0.8B-GGUF"
+MODEL_REPO = "bartowski/Qwen_Qwen3-0.6B-GGUF"
 FILES = {
-    "BF16": "Qwen3.5-0.8B-bf16.gguf",
-    "Q8_0": "Qwen3.5-0.8B-Q8_0.gguf",
-    "Q5_K_M": "Qwen3.5-0.8B-Q5_K_M.gguf",
-    "Q4_K_M": "Qwen3.5-0.8B-Q4_K_M.gguf",
-    "Q3_K_M": "Qwen3.5-0.8B-Q3_K_M.gguf",
+    "BF16": "Qwen3-0.6B-bf16.gguf",
+    "Q8_0": "Qwen3-0.6B-Q8_0.gguf",
+    "Q5_K_M": "Qwen3-0.6B-Q5_K_M.gguf",
+    "Q4_K_M": "Qwen3-0.6B-Q4_K_M.gguf",
+    "Q3_K_M": "Qwen3-0.6B-Q3_K_M.gguf",
 }
-# llama.cpp b9222: the conversion release used by the GGUF provider, not a custom patch.
+# llama.cpp b9222: pinned upstream release, not a custom patch.
 LLAMA_REF = "b9222"
 
 
@@ -191,7 +191,7 @@ def experiment(args):
         (args.out / "partial.json").write_text(json.dumps(payload, indent=2) + "\n")
     report = {
         "schema": 1, "status": "complete", "created_utc": datetime.now(timezone.utc).isoformat(),
-        "model_id": "Qwen/Qwen3.5-0.8B", "gguf_provider": MODEL_REPO, "llama_cpp_sha": commit,
+        "model_id": "Qwen/Qwen3-0.6B", "gguf_provider": MODEL_REPO, "llama_cpp_sha": commit,
         "cpu": cpu_identity(), "threads": args.threads, "context": args.context,
         "prompt_tokens": args.prompt_tokens, "generated_tokens": args.generated_tokens,
         "repetitions": args.repetitions, "corpus_sha256": corpus_hash,
