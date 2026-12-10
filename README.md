@@ -1,8 +1,8 @@
 # NeuroMinds Prototype 02
 
-**Target:** Qwen/Qwen3.5-0.8B (text-only) on Intel Xeon Linux CPU.
+**Target:** Qwen/Qwen3-0.6B (text-only) on Intel Xeon Linux CPU.
 
-This is an experimental **end-to-end native inference and evaluation foundation**, not yet the finished compiler-directed adaptive LLM runtime from the FYP proposal. It runs the actual hybrid Qwen3.5 model through optimized llama.cpp and evaluates observed quality, CPU speed and memory before making conservative request-level quantization choices.
+This is an experimental **end-to-end native inference and evaluation foundation**, not yet the finished compiler-directed adaptive LLM runtime from the FYP proposal. It runs the actual Qwen3 model through optimized llama.cpp and evaluates observed quality, CPU speed and memory before making conservative request-level quantization choices.
 
 ## VM setup
 
@@ -24,7 +24,7 @@ nm02 generate --report results/xeon/report.json --memory-budget-mib 4096 \
   --threads 4 --prompt "Explain compiler-directed adaptive quantization."
 ```
 
-Use `nm02 prepare --help` and `nm02 evaluate --help` for controls. Default backend ref `b9222` is a known llama.cpp version used by the third-party GGUF distributor; you can override it via `--llama-ref` and the exact checked-out SHA is recorded in the report. Quantized model artifacts are from `bartowski/Qwen_Qwen3.5-0.8B-GGUF`, derived from Qwen's official checkpoint; the variants were made with an importance matrix (imatrix).
+Use `nm02 prepare --help` and `nm02 evaluate --help` for controls. Default backend ref `b9222` is a pinned llama.cpp release; you can override it via `--llama-ref` and the exact checked-out SHA is recorded in the report. Quantized model artifacts are from `bartowski/Qwen_Qwen3-0.6B-GGUF`, derived from Qwen's official checkpoint; the variants were made with an importance matrix (imatrix).
 
 ## Features in this PR
 
@@ -36,6 +36,6 @@ Use `nm02 prepare --help` and `nm02 evaluate --help` for controls. Default backe
 
 ## Not implemented or claimed
 
-No end-to-end Xeon measurements have yet been made. The proposed **MLIR/LLVM compilation passes**, **runtime activation Inspector**, **token-level same-loaded-model executor dispatch**, **QEP error compensation**, **T-MAC LUT kernels**, **KV/recurrent-state precision switching**, **energy monitoring**, **task accuracy**, and **statistical uncertainty studies** remain open research and engineering work. Current selector is per request, not per token. Model reload is expensive and is not hidden. PPL alone does not certify task accuracy.
+No end-to-end Xeon measurements have yet been made. The proposed **MLIR/LLVM compilation passes**, **runtime activation Inspector**, **token-level same-loaded-model executor dispatch**, **QEP error compensation**, **T-MAC LUT kernels**, **KV-cache precision switching**, **energy monitoring**, **task accuracy**, and **statistical uncertainty studies** remain open research and engineering work. Current selector is per request, not per token. Model reload is expensive and is not hidden. PPL alone does not certify task accuracy.
 
 See [research methodology and remaining validation](docs/METHODOLOGY.md). The strongest quality-feasible static quantized baseline, rather than BF16 alone, must be used when claiming benefits from adaptation.
