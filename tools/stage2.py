@@ -5,6 +5,7 @@ import os
 from pathlib import Path
 import subprocess
 import sys
+import shutil
 
 ROOT = Path(__file__).resolve().parents[1]
 BACKEND = ROOT / ".deps" / "adaptive-native"
@@ -61,8 +62,24 @@ def main():
         p.error("Run setup first")
     os.environ["PATH"] = str(bin_dir) + os.pathsep + os.environ["PATH"]
     if a.command == "build":
+        cc = bin_dir / "x86_64-conda-linux-gnu-cc"
+        cxx = bin_dir / "x86_64-conda-linux-gnu-c++"
+        if not cc.exists():
+            cc = bin_dir / "x86_64-conda-linux-gnu-gcc"
+        if not cxx.exists():
+            cxx = bin_dir / "x86_64-conda-linux-gnu-g++"
+        if not cc.exists() or not cxx.exists():
+            p.error("Conda GCC/G++ missing; run setup")
+        os.environ["CC"] = str(cc)
+        os.environ["CXX"] = str(cxx)
+        build = BACKEND / "build/llm"
+        cache = build / "CMakeCache.txt"
+        if cache.exists() and f"CMAKE_CXX_COMPILER:FILEPATH={cxx}" not in cache.read_text():
+            shutil.rmtree(build)
         run(python, "tools/llm_assets.py", "build", "--jobs", a.jobs, "--llvm-bin", bin_dir)
     else:
+        if not (BACKEND / "build/llm/bin/nm-llm").is_file():
+            p.error("Native executable missing; run build successfully first")
         run(python, "tools/multi_precision.py", a.command, "--model", MODEL,
             "--threads", a.threads, "--context", a.context, "--results", a.results.resolve())
 
