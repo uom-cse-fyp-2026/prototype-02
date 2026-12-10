@@ -70,7 +70,7 @@ def run_checked(command: list[str], *, timeout: int = 1800) -> tuple[str, float,
     return out + "\n" + err, time.monotonic() - start, peak
 
 
-def sha256(path: Path) -> str:
+def _gguf_header(path: Path) -> bytes:\n    with path.open("rb") as f:\n        return f.read(4)\n\n\ndef sha256(path: Path) -> str:
     with path.open("rb") as stream:
         digest = hashlib.sha256()
         while chunk := stream.read(1024 * 1024):
@@ -106,7 +106,7 @@ def prepare(args):
     for name in args.variants:
         file = FILES[name]
         local = hf_hub_download(repo_id=MODEL_REPO, filename=file, local_dir=args.models)
-        if Path(local).read_bytes()[:4] != b"GGUF":
+        if not Path(local).is_file() or Path(local).stat().st_size < 1024 or _gguf_header(Path(local)) != b"GGUF":
             raise ValueError(f"Invalid GGUF header for {file}")
         print(f"{name}: {local} sha256={sha256(Path(local))}")
     print("Preparation finished. Record the Git SHA and model hashes in every experiment.")
@@ -167,7 +167,7 @@ def experiment(args):
     records = {}
     for variant in args.variants:
         model = args.models / FILES[variant]
-        if not model.is_file() or model.stat().st_size < 1024 or model.open("rb").read(4) != b"GGUF":
+        if not model.is_file() or model.stat().st_size < 1024 or _gguf_header(model) != b"GGUF":
             raise ValueError(f"Missing or malformed model {model}; use prepare")
         common = ["-m", str(model), "-t", str(args.threads), "-ngl", "0"]
         bench, bench_elapsed, bench_rss = run_checked([str(bins["bench"]), *common,
