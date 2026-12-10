@@ -42,12 +42,15 @@ def configure():
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("command", choices=["configure", "setup", "build", "validate", "prepare", "calibrate", "benchmark", "quick"])
+    p.add_argument("command", choices=["configure", "setup", "build", "validate", "prepare", "calibrate", "benchmark", "quick", "smoke"])
     p.add_argument("--jobs", type=int, default=4)
     p.add_argument("--threads", type=int, default=4)
     p.add_argument("--context", type=int, default=512)
-    p.add_argument("--results", type=Path, default=ROOT/"results/stage2")
+    p.add_argument("--results", type=Path)
+    p.add_argument("--tokens", type=int, default=12, help="Decode steps for real-model smoke")
     a = p.parse_args()
+    if a.results is None:
+        a.results = ROOT / ("results/stage2-smoke" if a.command == "smoke" else "results/stage2")
     if a.command == "configure":
         configure()
         return
@@ -80,8 +83,13 @@ def main():
     else:
         if not (BACKEND / "build/llm/bin/nm-llm").is_file():
             p.error("Native executable missing; run build successfully first")
-        run(python, "tools/multi_precision.py", a.command, "--model", MODEL,
-            "--threads", a.threads, "--context", a.context, "--results", a.results.resolve())
+        if a.command == "smoke":
+            run(python, ROOT / "tools/stage2_smoke.py", "--backend", BACKEND,
+                "--model", MODEL, "--threads", a.threads, "--context", a.context,
+                "--tokens", a.tokens, "--results", a.results.resolve())
+        else:
+            run(python, "tools/multi_precision.py", a.command, "--model", MODEL,
+                "--threads", a.threads, "--context", a.context, "--results", a.results.resolve())
 
 if __name__ == "__main__":
     main()
