@@ -1,0 +1,1762 @@
+{
+  "schema": 1,
+  "model": "Qwen/Qwen3-0.6B",
+  "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+  "corpus_sha256": "dfaea802c240eb92f003b8d7e77087cc7ea7071c68f101ad02d178e6aade41a1",
+  "max_kl": 0.01,
+  "max_nll_increase": 0.05,
+  "retest_margin": 0.1,
+  "counts": {
+    "retain": 83,
+    "retest": 6,
+    "defer": 79
+  },
+  "layers": {
+    "0": [
+      {
+        "weight_bits": 32,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.04343402688391507,
+        "max_kl": 0.00043434026883915067,
+        "max_nll_increase": -0.00024175643920898438,
+        "max_local_error": 0.041652653366327286,
+        "max_final_hidden_error": 0.01035911962389946
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 32,
+        "status": "retain",
+        "budget_ratio": 0.6188479252159595,
+        "max_kl": 0.0061884792521595955,
+        "max_nll_increase": 0.010595321655273438,
+        "max_local_error": 0.10927218943834305,
+        "max_final_hidden_error": 0.03813865780830383
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.6685259751975536,
+        "max_kl": 0.006685259751975536,
+        "max_nll_increase": 0.008374929428100586,
+        "max_local_error": 0.11705607175827026,
+        "max_final_hidden_error": 0.0394759364426136
+      },
+      {
+        "weight_bits": 3,
+        "activation_bits": 8,
+        "status": "defer",
+        "budget_ratio": 1.9200708717107773,
+        "max_kl": 0.019200708717107773,
+        "max_nll_increase": 0.031212568283081055,
+        "max_local_error": 0.24303843080997467,
+        "max_final_hidden_error": 0.07892576605081558
+      },
+      {
+        "weight_bits": 32,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 14.080291986465454,
+        "max_kl": 0.14080291986465454,
+        "max_nll_increase": 0.11158108711242676,
+        "max_local_error": 0.6516722440719604,
+        "max_final_hidden_error": 0.228529155254364
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 14.332517981529236,
+        "max_kl": 0.14332517981529236,
+        "max_nll_increase": 0.11620545387268066,
+        "max_local_error": 0.6615630388259888,
+        "max_final_hidden_error": 0.23114366829395294
+      }
+    ],
+    "1": [
+      {
+        "weight_bits": 32,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.22343932650983334,
+        "max_kl": 0.0022343932650983334,
+        "max_nll_increase": -0.003036975860595703,
+        "max_local_error": 0.07751812040805817,
+        "max_final_hidden_error": 0.021904248744249344
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 32,
+        "status": "retain",
+        "budget_ratio": 0.9841388091444969,
+        "max_kl": 0.00984138809144497,
+        "max_nll_increase": 0.029462575912475586,
+        "max_local_error": 0.14575821161270142,
+        "max_final_hidden_error": 0.05086091533303261
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 8,
+        "status": "defer",
+        "budget_ratio": 1.170101948082447,
+        "max_kl": 0.01170101948082447,
+        "max_nll_increase": 0.03185462951660156,
+        "max_local_error": 0.16526950895786285,
+        "max_final_hidden_error": 0.05627119913697243
+      },
+      {
+        "weight_bits": 3,
+        "activation_bits": 8,
+        "status": "defer",
+        "budget_ratio": 5.878668278455734,
+        "max_kl": 0.05878668278455734,
+        "max_nll_increase": 0.017250776290893555,
+        "max_local_error": 0.29123127460479736,
+        "max_final_hidden_error": 0.12227340042591095
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 38.83205950260162,
+        "max_kl": 0.38832059502601624,
+        "max_nll_increase": 0.3321537971496582,
+        "max_local_error": 0.8316037654876709,
+        "max_final_hidden_error": 0.3257271349430084
+      },
+      {
+        "weight_bits": 32,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 42.995673418045044,
+        "max_kl": 0.42995673418045044,
+        "max_nll_increase": 0.3625757694244385,
+        "max_local_error": 0.8211968541145325,
+        "max_final_hidden_error": 0.3496866822242737
+      }
+    ],
+    "2": [
+      {
+        "weight_bits": 32,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.35786936059594154,
+        "max_kl": 0.0035786936059594154,
+        "max_nll_increase": 0.008227109909057617,
+        "max_local_error": 0.06485243141651154,
+        "max_final_hidden_error": 0.02987038344144821
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 32,
+        "status": "retain",
+        "budget_ratio": 0.9371805191040039,
+        "max_kl": 0.009368164464831352,
+        "max_nll_increase": 0.046859025955200195,
+        "max_local_error": 0.11909071356058121,
+        "max_final_hidden_error": 0.05164243280887604
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 8,
+        "status": "defer",
+        "budget_ratio": 1.4437668956816196,
+        "max_kl": 0.014437668956816196,
+        "max_nll_increase": 0.04568004608154297,
+        "max_local_error": 0.1359143704175949,
+        "max_final_hidden_error": 0.06324324756860733
+      },
+      {
+        "weight_bits": 3,
+        "activation_bits": 8,
+        "status": "defer",
+        "budget_ratio": 5.963359773159027,
+        "max_kl": 0.05963359773159027,
+        "max_nll_increase": 0.056859731674194336,
+        "max_local_error": 0.2437247633934021,
+        "max_final_hidden_error": 0.11336001753807068
+      },
+      {
+        "weight_bits": 32,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 612.1479034423828,
+        "max_kl": 6.121479034423828,
+        "max_nll_increase": 5.577136039733887,
+        "max_local_error": 0.8425173759460449,
+        "max_final_hidden_error": 1.0986340045928955
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 623.2535362243652,
+        "max_kl": 6.232535362243652,
+        "max_nll_increase": 5.855151176452637,
+        "max_local_error": 0.849992573261261,
+        "max_final_hidden_error": 1.110845685005188
+      }
+    ],
+    "3": [
+      {
+        "weight_bits": 32,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.09193049045279622,
+        "max_kl": 0.0009193049045279622,
+        "max_nll_increase": -0.0013773441314697266,
+        "max_local_error": 0.06205574423074722,
+        "max_final_hidden_error": 0.015474487096071243
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 32,
+        "status": "retain",
+        "budget_ratio": 0.8197608403861523,
+        "max_kl": 0.008197608403861523,
+        "max_nll_increase": -0.01021432876586914,
+        "max_local_error": 0.12595531344413757,
+        "max_final_hidden_error": 0.04671892523765564
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 8,
+        "status": "retest",
+        "budget_ratio": 1.0695954784750938,
+        "max_kl": 0.010695954784750938,
+        "max_nll_increase": -0.01427769660949707,
+        "max_local_error": 0.14045339822769165,
+        "max_final_hidden_error": 0.051741234958171844
+      },
+      {
+        "weight_bits": 3,
+        "activation_bits": 8,
+        "status": "defer",
+        "budget_ratio": 3.6897551268339157,
+        "max_kl": 0.03689755126833916,
+        "max_nll_increase": 0.10170745849609375,
+        "max_local_error": 0.2654294967651367,
+        "max_final_hidden_error": 0.10295814275741577
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 23.769044876098633,
+        "max_kl": 0.23769044876098633,
+        "max_nll_increase": 0.2610316276550293,
+        "max_local_error": 0.7796356081962585,
+        "max_final_hidden_error": 0.23079164326190948
+      },
+      {
+        "weight_bits": 32,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 26.283183693885803,
+        "max_kl": 0.26283183693885803,
+        "max_nll_increase": 0.33411216735839844,
+        "max_local_error": 0.770398736000061,
+        "max_final_hidden_error": 0.23363728821277618
+      }
+    ],
+    "4": [
+      {
+        "weight_bits": 32,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.11074542999267578,
+        "max_kl": 0.0005867679719813168,
+        "max_nll_increase": 0.005537271499633789,
+        "max_local_error": 0.04678471013903618,
+        "max_final_hidden_error": 0.012855758890509605
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 32,
+        "status": "retest",
+        "budget_ratio": 1.0003423690795898,
+        "max_kl": 0.008991265669465065,
+        "max_nll_increase": 0.05001711845397949,
+        "max_local_error": 0.11609311401844025,
+        "max_final_hidden_error": 0.049352288246154785
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 8,
+        "status": "retest",
+        "budget_ratio": 1.0934782028198242,
+        "max_kl": 0.01010778546333313,
+        "max_nll_increase": 0.05467391014099121,
+        "max_local_error": 0.12524700164794922,
+        "max_final_hidden_error": 0.052747711539268494
+      },
+      {
+        "weight_bits": 3,
+        "activation_bits": 8,
+        "status": "defer",
+        "budget_ratio": 2.798420935869217,
+        "max_kl": 0.02798420935869217,
+        "max_nll_increase": 0.035581350326538086,
+        "max_local_error": 0.2531481683254242,
+        "max_final_hidden_error": 0.0788937509059906
+      },
+      {
+        "weight_bits": 32,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 17.41795539855957,
+        "max_kl": 0.1741795539855957,
+        "max_nll_increase": 0.1161811351776123,
+        "max_local_error": 0.6934091448783875,
+        "max_final_hidden_error": 0.195651575922966
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 18.132629990577698,
+        "max_kl": 0.18132629990577698,
+        "max_nll_increase": 0.11970400810241699,
+        "max_local_error": 0.7031534314155579,
+        "max_final_hidden_error": 0.19150221347808838
+      }
+    ],
+    "5": [
+      {
+        "weight_bits": 32,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.03774566575884819,
+        "max_kl": 0.0003774566575884819,
+        "max_nll_increase": -0.001041412353515625,
+        "max_local_error": 0.039722997695207596,
+        "max_final_hidden_error": 0.008833616971969604
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 32,
+        "status": "retain",
+        "budget_ratio": 0.33296553883701563,
+        "max_kl": 0.0033296553883701563,
+        "max_nll_increase": 0.008426189422607422,
+        "max_local_error": 0.11018185317516327,
+        "max_final_hidden_error": 0.028401164337992668
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.35753215197473764,
+        "max_kl": 0.0035753215197473764,
+        "max_nll_increase": 0.005626678466796875,
+        "max_local_error": 0.11720219999551773,
+        "max_final_hidden_error": 0.02950361929833889
+      },
+      {
+        "weight_bits": 3,
+        "activation_bits": 8,
+        "status": "defer",
+        "budget_ratio": 2.0068569108843803,
+        "max_kl": 0.020068569108843803,
+        "max_nll_increase": 0.03451228141784668,
+        "max_local_error": 0.24910540878772736,
+        "max_final_hidden_error": 0.0697140246629715
+      },
+      {
+        "weight_bits": 32,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 11.985793709754944,
+        "max_kl": 0.11985793709754944,
+        "max_nll_increase": 0.12004256248474121,
+        "max_local_error": 0.6440960764884949,
+        "max_final_hidden_error": 0.16044999659061432
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 14.383625984191895,
+        "max_kl": 0.14383625984191895,
+        "max_nll_increase": 0.1349804401397705,
+        "max_local_error": 0.6545442938804626,
+        "max_final_hidden_error": 0.17979122698307037
+      }
+    ],
+    "6": [
+      {
+        "weight_bits": 32,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.03258455544710159,
+        "max_kl": 0.00032584555447101593,
+        "max_nll_increase": 0.0004277229309082031,
+        "max_local_error": 0.037581752985715866,
+        "max_final_hidden_error": 0.008493521250784397
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 32,
+        "status": "retain",
+        "budget_ratio": 0.3817330580204725,
+        "max_kl": 0.0038173305802047253,
+        "max_nll_increase": 0.018658876419067383,
+        "max_local_error": 0.11002465337514877,
+        "max_final_hidden_error": 0.035352617502212524
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.4049878101795912,
+        "max_kl": 0.004049878101795912,
+        "max_nll_increase": 0.01557159423828125,
+        "max_local_error": 0.11648078262805939,
+        "max_final_hidden_error": 0.03650942072272301
+      },
+      {
+        "weight_bits": 3,
+        "activation_bits": 8,
+        "status": "defer",
+        "budget_ratio": 2.6004087179899216,
+        "max_kl": 0.026004087179899216,
+        "max_nll_increase": 0.07402300834655762,
+        "max_local_error": 0.25089240074157715,
+        "max_final_hidden_error": 0.08280816674232483
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 10.317997634410858,
+        "max_kl": 0.10317997634410858,
+        "max_nll_increase": 0.2333521842956543,
+        "max_local_error": 0.6422386169433594,
+        "max_final_hidden_error": 0.16645067930221558
+      },
+      {
+        "weight_bits": 32,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 10.727937519550323,
+        "max_kl": 0.10727937519550323,
+        "max_nll_increase": 0.2051229476928711,
+        "max_local_error": 0.6311330795288086,
+        "max_final_hidden_error": 0.16135811805725098
+      }
+    ],
+    "7": [
+      {
+        "weight_bits": 32,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.020417534688021988,
+        "max_kl": 0.00020417534688021988,
+        "max_nll_increase": 0.0007474422454833984,
+        "max_local_error": 0.03797495737671852,
+        "max_final_hidden_error": 0.007206222973763943
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 32,
+        "status": "retain",
+        "budget_ratio": 0.28716037049889565,
+        "max_kl": 0.0028716037049889565,
+        "max_nll_increase": -0.0034210681915283203,
+        "max_local_error": 0.10890386998653412,
+        "max_final_hidden_error": 0.028297826647758484
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.31991563737392426,
+        "max_kl": 0.0031991563737392426,
+        "max_nll_increase": -0.0024101734161376953,
+        "max_local_error": 0.11531505733728409,
+        "max_final_hidden_error": 0.03021921217441559
+      },
+      {
+        "weight_bits": 3,
+        "activation_bits": 8,
+        "status": "defer",
+        "budget_ratio": 1.830839365720749,
+        "max_kl": 0.01830839365720749,
+        "max_nll_increase": 0.02731490135192871,
+        "max_local_error": 0.24928461015224457,
+        "max_final_hidden_error": 0.06832023710012436
+      },
+      {
+        "weight_bits": 32,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 5.4828256368637085,
+        "max_kl": 0.054828256368637085,
+        "max_nll_increase": 0.04599738121032715,
+        "max_local_error": 0.6268734931945801,
+        "max_final_hidden_error": 0.1175026148557663
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 5.748571828007698,
+        "max_kl": 0.05748571828007698,
+        "max_nll_increase": 0.05264854431152344,
+        "max_local_error": 0.6379835605621338,
+        "max_final_hidden_error": 0.12456122040748596
+      }
+    ],
+    "8": [
+      {
+        "weight_bits": 32,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.01508925051894039,
+        "max_kl": 0.0001508925051894039,
+        "max_nll_increase": -0.0008990764617919922,
+        "max_local_error": 0.03632321208715439,
+        "max_final_hidden_error": 0.006316135637462139
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.3218269348144531,
+        "max_kl": 0.0019252636702731252,
+        "max_nll_increase": 0.016091346740722656,
+        "max_local_error": 0.11517941206693649,
+        "max_final_hidden_error": 0.023608271032571793
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 32,
+        "status": "retain",
+        "budget_ratio": 0.3591632843017578,
+        "max_kl": 0.0017562784487381577,
+        "max_nll_increase": 0.01795816421508789,
+        "max_local_error": 0.10925761610269547,
+        "max_final_hidden_error": 0.02236512303352356
+      },
+      {
+        "weight_bits": 3,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.9553422220051289,
+        "max_kl": 0.009553422220051289,
+        "max_nll_increase": 0.037587881088256836,
+        "max_local_error": 0.24882613122463226,
+        "max_final_hidden_error": 0.05067194253206253
+      },
+      {
+        "weight_bits": 32,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 5.30184805393219,
+        "max_kl": 0.0530184805393219,
+        "max_nll_increase": 0.138519287109375,
+        "max_local_error": 0.6047959923744202,
+        "max_final_hidden_error": 0.11946960538625717
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 5.743391439318657,
+        "max_kl": 0.05743391439318657,
+        "max_nll_increase": 0.13698124885559082,
+        "max_local_error": 0.6161913871765137,
+        "max_final_hidden_error": 0.12610173225402832
+      }
+    ],
+    "9": [
+      {
+        "weight_bits": 32,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.02068042755126953,
+        "max_kl": 0.00016009437968023121,
+        "max_nll_increase": 0.0010340213775634766,
+        "max_local_error": 0.03965409845113754,
+        "max_final_hidden_error": 0.006462299730628729
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.24036407470703125,
+        "max_kl": 0.002272329293191433,
+        "max_nll_increase": 0.012018203735351562,
+        "max_local_error": 0.11407800763845444,
+        "max_final_hidden_error": 0.02599477395415306
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 32,
+        "status": "retain",
+        "budget_ratio": 0.2680349349975586,
+        "max_kl": 0.002108944347128272,
+        "max_nll_increase": 0.01340174674987793,
+        "max_local_error": 0.10691658407449722,
+        "max_final_hidden_error": 0.02532447688281536
+      },
+      {
+        "weight_bits": 3,
+        "activation_bits": 8,
+        "status": "retest",
+        "budget_ratio": 1.011305209249258,
+        "max_kl": 0.01011305209249258,
+        "max_nll_increase": 0.016102075576782227,
+        "max_local_error": 0.24243350327014923,
+        "max_final_hidden_error": 0.05729818716645241
+      },
+      {
+        "weight_bits": 32,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 5.6415412575006485,
+        "max_kl": 0.056415412575006485,
+        "max_nll_increase": 0.03295421600341797,
+        "max_local_error": 0.6204563975334167,
+        "max_final_hidden_error": 0.1228686049580574
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 5.751297622919083,
+        "max_kl": 0.057512976229190826,
+        "max_nll_increase": 0.02737903594970703,
+        "max_local_error": 0.6302374601364136,
+        "max_final_hidden_error": 0.1262645572423935
+      }
+    ],
+    "10": [
+      {
+        "weight_bits": 32,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.016974277968984097,
+        "max_kl": 0.00016974277968984097,
+        "max_nll_increase": -0.00019431114196777344,
+        "max_local_error": 0.038453370332717896,
+        "max_final_hidden_error": 0.006690365727990866
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 32,
+        "status": "retain",
+        "budget_ratio": 0.17736325971782207,
+        "max_kl": 0.0017736325971782207,
+        "max_nll_increase": -0.001962423324584961,
+        "max_local_error": 0.10280538350343704,
+        "max_final_hidden_error": 0.022893594577908516
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.2040043007582426,
+        "max_kl": 0.002040043007582426,
+        "max_nll_increase": -0.004155158996582031,
+        "max_local_error": 0.10993532091379166,
+        "max_final_hidden_error": 0.024117399007081985
+      },
+      {
+        "weight_bits": 3,
+        "activation_bits": 8,
+        "status": "defer",
+        "budget_ratio": 1.2533336877822876,
+        "max_kl": 0.012533336877822876,
+        "max_nll_increase": 0.02042865753173828,
+        "max_local_error": 0.2350599765777588,
+        "max_final_hidden_error": 0.053938884288072586
+      },
+      {
+        "weight_bits": 32,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 5.124646425247192,
+        "max_kl": 0.051246464252471924,
+        "max_nll_increase": 0.06771016120910645,
+        "max_local_error": 0.588437557220459,
+        "max_final_hidden_error": 0.11785712838172913
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 5.503647029399872,
+        "max_kl": 0.05503647029399872,
+        "max_nll_increase": 0.06611418724060059,
+        "max_local_error": 0.5980169773101807,
+        "max_final_hidden_error": 0.11848542839288712
+      }
+    ],
+    "11": [
+      {
+        "weight_bits": 32,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.060906410217285156,
+        "max_kl": 0.0001270142529392615,
+        "max_nll_increase": 0.003045320510864258,
+        "max_local_error": 0.036717139184474945,
+        "max_final_hidden_error": 0.005596783943474293
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 32,
+        "status": "retain",
+        "budget_ratio": 0.144777272362262,
+        "max_kl": 0.00144777272362262,
+        "max_nll_increase": 0.001535177230834961,
+        "max_local_error": 0.10711107403039932,
+        "max_final_hidden_error": 0.019567033275961876
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.15870773931965232,
+        "max_kl": 0.0015870773931965232,
+        "max_nll_increase": 0.0045166015625,
+        "max_local_error": 0.11341990530490875,
+        "max_final_hidden_error": 0.020295429974794388
+      },
+      {
+        "weight_bits": 3,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.8466435596346855,
+        "max_kl": 0.008466435596346855,
+        "max_nll_increase": 0.007658243179321289,
+        "max_local_error": 0.244036003947258,
+        "max_final_hidden_error": 0.04608001187443733
+      },
+      {
+        "weight_bits": 32,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 3.663504868745804,
+        "max_kl": 0.03663504868745804,
+        "max_nll_increase": 0.06086277961730957,
+        "max_local_error": 0.5935897827148438,
+        "max_final_hidden_error": 0.0942695140838623
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 3.667648136615753,
+        "max_kl": 0.03667648136615753,
+        "max_nll_increase": 0.058675527572631836,
+        "max_local_error": 0.6040777564048767,
+        "max_final_hidden_error": 0.09676731377840042
+      }
+    ],
+    "12": [
+      {
+        "weight_bits": 32,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.008910293399821967,
+        "max_kl": 8.910293399821967e-05,
+        "max_nll_increase": -0.0007970333099365234,
+        "max_local_error": 0.038774725049734116,
+        "max_final_hidden_error": 0.005154596641659737
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.2830171585083008,
+        "max_kl": 0.0011911424808204174,
+        "max_nll_increase": 0.014150857925415039,
+        "max_local_error": 0.11844135820865631,
+        "max_final_hidden_error": 0.0178413987159729
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 32,
+        "status": "retain",
+        "budget_ratio": 0.3014183044433594,
+        "max_kl": 0.0010769310174509883,
+        "max_nll_increase": 0.015070915222167969,
+        "max_local_error": 0.11200086027383804,
+        "max_final_hidden_error": 0.01692943461239338
+      },
+      {
+        "weight_bits": 3,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.699315071105957,
+        "max_kl": 0.006504145450890064,
+        "max_nll_increase": 0.03496575355529785,
+        "max_local_error": 0.25763100385665894,
+        "max_final_hidden_error": 0.03964843600988388
+      },
+      {
+        "weight_bits": 32,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 3.0829261988401413,
+        "max_kl": 0.030829261988401413,
+        "max_nll_increase": 0.02110767364501953,
+        "max_local_error": 0.6175010204315186,
+        "max_final_hidden_error": 0.08983080089092255
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 3.4587375819683075,
+        "max_kl": 0.034587375819683075,
+        "max_nll_increase": 0.027327775955200195,
+        "max_local_error": 0.6290168166160583,
+        "max_final_hidden_error": 0.09489665180444717
+      }
+    ],
+    "13": [
+      {
+        "weight_bits": 32,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.013957023620605469,
+        "max_kl": 7.262582221301273e-05,
+        "max_nll_increase": 0.0006978511810302734,
+        "max_local_error": 0.03688592463731766,
+        "max_final_hidden_error": 0.004245467018336058
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 32,
+        "status": "retain",
+        "budget_ratio": 0.0908500631339848,
+        "max_kl": 0.000908500631339848,
+        "max_nll_increase": 0.0020284652709960938,
+        "max_local_error": 0.10945383459329605,
+        "max_final_hidden_error": 0.015739569440484047
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.09922574972733855,
+        "max_kl": 0.0009922574972733855,
+        "max_nll_increase": 0.0024290084838867188,
+        "max_local_error": 0.11545850336551666,
+        "max_final_hidden_error": 0.01639765501022339
+      },
+      {
+        "weight_bits": 3,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.7587629836052656,
+        "max_kl": 0.007587629836052656,
+        "max_nll_increase": 0.011819839477539062,
+        "max_local_error": 0.254182904958725,
+        "max_final_hidden_error": 0.04356705769896507
+      },
+      {
+        "weight_bits": 32,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 2.5525951758027077,
+        "max_kl": 0.025525951758027077,
+        "max_nll_increase": 0.004805803298950195,
+        "max_local_error": 0.5928972959518433,
+        "max_final_hidden_error": 0.07940782606601715
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 2.6725035160779953,
+        "max_kl": 0.026725035160779953,
+        "max_nll_increase": 0.002656221389770508,
+        "max_local_error": 0.6042020320892334,
+        "max_final_hidden_error": 0.0812854990363121
+      }
+    ],
+    "14": [
+      {
+        "weight_bits": 32,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.009434140520170331,
+        "max_kl": 9.434140520170331e-05,
+        "max_nll_increase": -0.0022449493408203125,
+        "max_local_error": 0.034970927983522415,
+        "max_final_hidden_error": 0.004700620658695698
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.0985364313237369,
+        "max_kl": 0.000985364313237369,
+        "max_nll_increase": 0.0034210681915283203,
+        "max_local_error": 0.10798583924770355,
+        "max_final_hidden_error": 0.01681233011186123
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 32,
+        "status": "retain",
+        "budget_ratio": 0.11355876922607422,
+        "max_kl": 0.0009044956532306969,
+        "max_nll_increase": 0.005677938461303711,
+        "max_local_error": 0.1025792583823204,
+        "max_final_hidden_error": 0.015969226136803627
+      },
+      {
+        "weight_bits": 3,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.6063783075660467,
+        "max_kl": 0.006063783075660467,
+        "max_nll_increase": 0.0247037410736084,
+        "max_local_error": 0.23698928952217102,
+        "max_final_hidden_error": 0.03963128477334976
+      },
+      {
+        "weight_bits": 32,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 1.963522657752037,
+        "max_kl": 0.01963522657752037,
+        "max_nll_increase": 0.05062389373779297,
+        "max_local_error": 0.5659533739089966,
+        "max_final_hidden_error": 0.07326621562242508
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 2.032720670104027,
+        "max_kl": 0.020327206701040268,
+        "max_nll_increase": 0.060692787170410156,
+        "max_local_error": 0.576732337474823,
+        "max_final_hidden_error": 0.07573224604129791
+      }
+    ],
+    "15": [
+      {
+        "weight_bits": 32,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.057282447814941406,
+        "max_kl": 0.00011618196003837511,
+        "max_nll_increase": 0.0028641223907470703,
+        "max_local_error": 0.0365869514644146,
+        "max_final_hidden_error": 0.0053591737523674965
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 32,
+        "status": "retain",
+        "budget_ratio": 0.1505279541015625,
+        "max_kl": 0.0011808752315118909,
+        "max_nll_increase": 0.007526397705078125,
+        "max_local_error": 0.1005214974284172,
+        "max_final_hidden_error": 0.018334856256842613
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.18710613250732422,
+        "max_kl": 0.0013212432386353612,
+        "max_nll_increase": 0.009355306625366211,
+        "max_local_error": 0.10706786811351776,
+        "max_final_hidden_error": 0.019197164103388786
+      },
+      {
+        "weight_bits": 3,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.984349250793457,
+        "max_kl": 0.00866386853158474,
+        "max_nll_increase": 0.04921746253967285,
+        "max_local_error": 0.23285388946533203,
+        "max_final_hidden_error": 0.046356551349163055
+      },
+      {
+        "weight_bits": 32,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 2.918761596083641,
+        "max_kl": 0.02918761596083641,
+        "max_nll_increase": 0.09722328186035156,
+        "max_local_error": 0.5703257918357849,
+        "max_final_hidden_error": 0.09275397658348083
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 2.9571175575256348,
+        "max_kl": 0.029571175575256348,
+        "max_nll_increase": 0.09237337112426758,
+        "max_local_error": 0.5801840424537659,
+        "max_final_hidden_error": 0.0934290960431099
+      }
+    ],
+    "16": [
+      {
+        "weight_bits": 32,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.022949441336095333,
+        "max_kl": 0.00022949441336095333,
+        "max_nll_increase": -0.0019488334655761719,
+        "max_local_error": 0.0351959653198719,
+        "max_final_hidden_error": 0.008140861056745052
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 32,
+        "status": "retain",
+        "budget_ratio": 0.19622924737632275,
+        "max_kl": 0.0019622924737632275,
+        "max_nll_increase": 0.004496574401855469,
+        "max_local_error": 0.0963071659207344,
+        "max_final_hidden_error": 0.02648475393652916
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.23262787144631147,
+        "max_kl": 0.0023262787144631147,
+        "max_nll_increase": 0.0017642974853515625,
+        "max_local_error": 0.10268519818782806,
+        "max_final_hidden_error": 0.027461912482976913
+      },
+      {
+        "weight_bits": 3,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.9546946734189987,
+        "max_kl": 0.009546946734189987,
+        "max_nll_increase": 0.008797883987426758,
+        "max_local_error": 0.22031690180301666,
+        "max_final_hidden_error": 0.056017015129327774
+      },
+      {
+        "weight_bits": 32,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 5.407607555389404,
+        "max_kl": 0.05407607555389404,
+        "max_nll_increase": 0.0408320426940918,
+        "max_local_error": 0.5304120182991028,
+        "max_final_hidden_error": 0.14290091395378113
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 5.48897460103035,
+        "max_kl": 0.0548897460103035,
+        "max_nll_increase": 0.048319339752197266,
+        "max_local_error": 0.539853572845459,
+        "max_final_hidden_error": 0.14237940311431885
+      }
+    ],
+    "17": [
+      {
+        "weight_bits": 32,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.07996559143066406,
+        "max_kl": 0.0001723112363833934,
+        "max_nll_increase": 0.003998279571533203,
+        "max_local_error": 0.03361128643155098,
+        "max_final_hidden_error": 0.0067392876371741295
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 32,
+        "status": "retain",
+        "budget_ratio": 0.15773834893479943,
+        "max_kl": 0.0015773834893479943,
+        "max_nll_increase": 0.002755403518676758,
+        "max_local_error": 0.09250420331954956,
+        "max_final_hidden_error": 0.02310696244239807
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.1771524315699935,
+        "max_kl": 0.001771524315699935,
+        "max_nll_increase": -0.00025153160095214844,
+        "max_local_error": 0.09846331924200058,
+        "max_final_hidden_error": 0.024106774479150772
+      },
+      {
+        "weight_bits": 3,
+        "activation_bits": 8,
+        "status": "retest",
+        "budget_ratio": 1.07658039778471,
+        "max_kl": 0.0107658039778471,
+        "max_nll_increase": 0.05365300178527832,
+        "max_local_error": 0.21337519586086273,
+        "max_final_hidden_error": 0.05601639673113823
+      },
+      {
+        "weight_bits": 32,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 3.80815789103508,
+        "max_kl": 0.0380815789103508,
+        "max_nll_increase": 0.012145757675170898,
+        "max_local_error": 0.4933820068836212,
+        "max_final_hidden_error": 0.10673660039901733
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 4.120956361293793,
+        "max_kl": 0.04120956361293793,
+        "max_nll_increase": 0.01130366325378418,
+        "max_local_error": 0.502476155757904,
+        "max_final_hidden_error": 0.10961578786373138
+      }
+    ],
+    "18": [
+      {
+        "weight_bits": 32,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.04978179931640625,
+        "max_kl": 0.00019537945627234876,
+        "max_nll_increase": 0.0024890899658203125,
+        "max_local_error": 0.02947916090488434,
+        "max_final_hidden_error": 0.007376817986369133
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.38860321044921875,
+        "max_kl": 0.0024921672884374857,
+        "max_nll_increase": 0.019430160522460938,
+        "max_local_error": 0.09045787900686264,
+        "max_final_hidden_error": 0.027441468089818954
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 32,
+        "status": "retain",
+        "budget_ratio": 0.4347991943359375,
+        "max_kl": 0.002257954329252243,
+        "max_nll_increase": 0.021739959716796875,
+        "max_local_error": 0.08544296771287918,
+        "max_final_hidden_error": 0.026201579719781876
+      },
+      {
+        "weight_bits": 3,
+        "activation_bits": 8,
+        "status": "defer",
+        "budget_ratio": 1.5690900385379791,
+        "max_kl": 0.01569090038537979,
+        "max_nll_increase": 0.0003941059112548828,
+        "max_local_error": 0.20007875561714172,
+        "max_final_hidden_error": 0.07209580391645432
+      },
+      {
+        "weight_bits": 32,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 5.200414732098579,
+        "max_kl": 0.052004147320985794,
+        "max_nll_increase": 0.0755927562713623,
+        "max_local_error": 0.4536009132862091,
+        "max_final_hidden_error": 0.1335173100233078
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 5.503422021865845,
+        "max_kl": 0.05503422021865845,
+        "max_nll_increase": 0.06890559196472168,
+        "max_local_error": 0.46214190125465393,
+        "max_final_hidden_error": 0.13478153944015503
+      }
+    ],
+    "19": [
+      {
+        "weight_bits": 32,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.051589012145996094,
+        "max_kl": 0.00020599967683665454,
+        "max_nll_increase": 0.0025794506072998047,
+        "max_local_error": 0.025621220469474792,
+        "max_final_hidden_error": 0.008527703583240509
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.3428987227380276,
+        "max_kl": 0.0034289872273802757,
+        "max_nll_increase": 0.009323835372924805,
+        "max_local_error": 0.08565079420804977,
+        "max_final_hidden_error": 0.03342943266034126
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 32,
+        "status": "retain",
+        "budget_ratio": 0.34668922889977694,
+        "max_kl": 0.0034668922889977694,
+        "max_nll_increase": 0.007414340972900391,
+        "max_local_error": 0.08169689774513245,
+        "max_final_hidden_error": 0.032924290746450424
+      },
+      {
+        "weight_bits": 3,
+        "activation_bits": 8,
+        "status": "defer",
+        "budget_ratio": 1.7489735037088394,
+        "max_kl": 0.017489735037088394,
+        "max_nll_increase": 0.00039005279541015625,
+        "max_local_error": 0.18886986374855042,
+        "max_final_hidden_error": 0.07285652309656143
+      },
+      {
+        "weight_bits": 32,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 6.457111239433289,
+        "max_kl": 0.06457111239433289,
+        "max_nll_increase": 0.01992964744567871,
+        "max_local_error": 0.4163294732570648,
+        "max_final_hidden_error": 0.14857955276966095
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 6.628719717264175,
+        "max_kl": 0.06628719717264175,
+        "max_nll_increase": 0.02655625343322754,
+        "max_local_error": 0.42500534653663635,
+        "max_final_hidden_error": 0.1522974669933319
+      }
+    ],
+    "20": [
+      {
+        "weight_bits": 32,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.04055500030517578,
+        "max_kl": 0.00025422111502848566,
+        "max_nll_increase": 0.002027750015258789,
+        "max_local_error": 0.02539634145796299,
+        "max_final_hidden_error": 0.00902308989316225
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 32,
+        "status": "retain",
+        "budget_ratio": 0.28201916720718145,
+        "max_kl": 0.0028201916720718145,
+        "max_nll_increase": -0.002026081085205078,
+        "max_local_error": 0.08476731926202774,
+        "max_final_hidden_error": 0.032856300473213196
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.3091284306719899,
+        "max_kl": 0.003091284306719899,
+        "max_nll_increase": 0.0003235340118408203,
+        "max_local_error": 0.08845124393701553,
+        "max_final_hidden_error": 0.03421051427721977
+      },
+      {
+        "weight_bits": 3,
+        "activation_bits": 8,
+        "status": "defer",
+        "budget_ratio": 1.9135808572173119,
+        "max_kl": 0.01913580857217312,
+        "max_nll_increase": 0.021592140197753906,
+        "max_local_error": 0.19816254079341888,
+        "max_final_hidden_error": 0.07882034033536911
+      },
+      {
+        "weight_bits": 32,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 5.9575404971838,
+        "max_kl": 0.059575404971838,
+        "max_nll_increase": 0.11569619178771973,
+        "max_local_error": 0.4203628599643707,
+        "max_final_hidden_error": 0.14867080748081207
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 6.5519168972969055,
+        "max_kl": 0.06551916897296906,
+        "max_nll_increase": 0.11018872261047363,
+        "max_local_error": 0.429859459400177,
+        "max_final_hidden_error": 0.15244390070438385
+      }
+    ],
+    "21": [
+      {
+        "weight_bits": 32,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.10423660278320312,
+        "max_kl": 0.0002178876311518252,
+        "max_nll_increase": 0.005211830139160156,
+        "max_local_error": 0.0269063338637352,
+        "max_final_hidden_error": 0.008614974096417427
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 32,
+        "status": "retain",
+        "budget_ratio": 0.3073658561334014,
+        "max_kl": 0.003073658561334014,
+        "max_nll_increase": 0.007175922393798828,
+        "max_local_error": 0.09182071685791016,
+        "max_final_hidden_error": 0.03506594896316528
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.33782776445150375,
+        "max_kl": 0.0033782776445150375,
+        "max_nll_increase": 0.012120485305786133,
+        "max_local_error": 0.09568600356578827,
+        "max_final_hidden_error": 0.036073070019483566
+      },
+      {
+        "weight_bits": 3,
+        "activation_bits": 8,
+        "status": "defer",
+        "budget_ratio": 1.9862502813339233,
+        "max_kl": 0.019862502813339233,
+        "max_nll_increase": 0.07417130470275879,
+        "max_local_error": 0.21210013329982758,
+        "max_final_hidden_error": 0.08039098978042603
+      },
+      {
+        "weight_bits": 32,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 6.166212633252144,
+        "max_kl": 0.06166212633252144,
+        "max_nll_increase": 0.04023337364196777,
+        "max_local_error": 0.4519708454608917,
+        "max_final_hidden_error": 0.1513078808784485
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 6.6440649330616,
+        "max_kl": 0.066440649330616,
+        "max_nll_increase": 0.04694509506225586,
+        "max_local_error": 0.46282532811164856,
+        "max_final_hidden_error": 0.1564801037311554
+      }
+    ],
+    "22": [
+      {
+        "weight_bits": 32,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.035262107849121094,
+        "max_kl": 0.00014884513802826405,
+        "max_nll_increase": 0.0017631053924560547,
+        "max_local_error": 0.02816096879541874,
+        "max_final_hidden_error": 0.0078040058724582195
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 32,
+        "status": "retain",
+        "budget_ratio": 0.45406341552734375,
+        "max_kl": 0.003825278952717781,
+        "max_nll_increase": 0.022703170776367188,
+        "max_local_error": 0.09920774400234222,
+        "max_final_hidden_error": 0.03370183706283569
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.4562568664550781,
+        "max_kl": 0.0038889488205313683,
+        "max_nll_increase": 0.022812843322753906,
+        "max_local_error": 0.10314233601093292,
+        "max_final_hidden_error": 0.03471377491950989
+      },
+      {
+        "weight_bits": 3,
+        "activation_bits": 8,
+        "status": "defer",
+        "budget_ratio": 2.0751124247908592,
+        "max_kl": 0.020751124247908592,
+        "max_nll_increase": 0.005033969879150391,
+        "max_local_error": 0.22976331412792206,
+        "max_final_hidden_error": 0.08082655817270279
+      },
+      {
+        "weight_bits": 32,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 7.027991861104965,
+        "max_kl": 0.07027991861104965,
+        "max_nll_increase": 0.0542445182800293,
+        "max_local_error": 0.4809340536594391,
+        "max_final_hidden_error": 0.1402837336063385
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 7.7362872660160065,
+        "max_kl": 0.07736287266016006,
+        "max_nll_increase": 0.07038044929504395,
+        "max_local_error": 0.49291783571243286,
+        "max_final_hidden_error": 0.14647917449474335
+      }
+    ],
+    "23": [
+      {
+        "weight_bits": 32,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.016507285181432962,
+        "max_kl": 0.00016507285181432962,
+        "max_nll_increase": -0.0003809928894042969,
+        "max_local_error": 0.029656799510121346,
+        "max_final_hidden_error": 0.008012179285287857
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 32,
+        "status": "retain",
+        "budget_ratio": 0.4358651116490364,
+        "max_kl": 0.004358651116490364,
+        "max_nll_increase": 0.00901937484741211,
+        "max_local_error": 0.10133813321590424,
+        "max_final_hidden_error": 0.036533430218696594
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.4548083059489727,
+        "max_kl": 0.004548083059489727,
+        "max_nll_increase": 0.008767366409301758,
+        "max_local_error": 0.1056496724486351,
+        "max_final_hidden_error": 0.037552397698163986
+      },
+      {
+        "weight_bits": 3,
+        "activation_bits": 8,
+        "status": "defer",
+        "budget_ratio": 1.924772933125496,
+        "max_kl": 0.01924772933125496,
+        "max_nll_increase": 0.0067980289459228516,
+        "max_local_error": 0.2363010048866272,
+        "max_final_hidden_error": 0.08536588400602341
+      },
+      {
+        "weight_bits": 32,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 6.207903474569321,
+        "max_kl": 0.06207903474569321,
+        "max_nll_increase": 0.08508539199829102,
+        "max_local_error": 0.500424861907959,
+        "max_final_hidden_error": 0.1431514471769333
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 6.688065826892853,
+        "max_kl": 0.06688065826892853,
+        "max_nll_increase": 0.08796072006225586,
+        "max_local_error": 0.5120527744293213,
+        "max_final_hidden_error": 0.14739131927490234
+      }
+    ],
+    "24": [
+      {
+        "weight_bits": 32,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.018472078954800963,
+        "max_kl": 0.00018472078954800963,
+        "max_nll_increase": 1.049041748046875e-05,
+        "max_local_error": 0.03221943974494934,
+        "max_final_hidden_error": 0.008500026538968086
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 32,
+        "status": "retain",
+        "budget_ratio": 0.4229087382555008,
+        "max_kl": 0.004229087382555008,
+        "max_nll_increase": 0.011000394821166992,
+        "max_local_error": 0.10288647562265396,
+        "max_final_hidden_error": 0.03564383462071419
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.4598628729581833,
+        "max_kl": 0.004598628729581833,
+        "max_nll_increase": 0.010959863662719727,
+        "max_local_error": 0.10792141407728195,
+        "max_final_hidden_error": 0.03680884465575218
+      },
+      {
+        "weight_bits": 3,
+        "activation_bits": 8,
+        "status": "defer",
+        "budget_ratio": 1.8408382311463356,
+        "max_kl": 0.018408382311463356,
+        "max_nll_increase": 0.07272911071777344,
+        "max_local_error": 0.2413017898797989,
+        "max_final_hidden_error": 0.08306020498275757
+      },
+      {
+        "weight_bits": 32,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 5.939235165715218,
+        "max_kl": 0.059392351657152176,
+        "max_nll_increase": 0.08756828308105469,
+        "max_local_error": 0.5319240689277649,
+        "max_final_hidden_error": 0.15457892417907715
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 6.642010807991028,
+        "max_kl": 0.06642010807991028,
+        "max_nll_increase": 0.11397361755371094,
+        "max_local_error": 0.5432720184326172,
+        "max_final_hidden_error": 0.15944014489650726
+      }
+    ],
+    "25": [
+      {
+        "weight_bits": 32,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.029850006103515625,
+        "max_kl": 0.00026716163847595453,
+        "max_nll_increase": 0.0014925003051757812,
+        "max_local_error": 0.03737401217222214,
+        "max_final_hidden_error": 0.010494583286345005
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 32,
+        "status": "retain",
+        "budget_ratio": 0.5748261697590351,
+        "max_kl": 0.005748261697590351,
+        "max_nll_increase": 0.011210441589355469,
+        "max_local_error": 0.10556964576244354,
+        "max_final_hidden_error": 0.041030336171388626
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.5919796414673328,
+        "max_kl": 0.005919796414673328,
+        "max_nll_increase": 0.012980222702026367,
+        "max_local_error": 0.11188484728336334,
+        "max_final_hidden_error": 0.04249180480837822
+      },
+      {
+        "weight_bits": 3,
+        "activation_bits": 8,
+        "status": "defer",
+        "budget_ratio": 2.401803806424141,
+        "max_kl": 0.02401803806424141,
+        "max_nll_increase": 0.06748080253601074,
+        "max_local_error": 0.2420964390039444,
+        "max_final_hidden_error": 0.0862421914935112
+      },
+      {
+        "weight_bits": 32,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 8.439356088638306,
+        "max_kl": 0.08439356088638306,
+        "max_nll_increase": 0.0931711196899414,
+        "max_local_error": 0.5741205811500549,
+        "max_final_hidden_error": 0.17444626986980438
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 9.621553868055344,
+        "max_kl": 0.09621553868055344,
+        "max_nll_increase": 0.08250951766967773,
+        "max_local_error": 0.5849627256393433,
+        "max_final_hidden_error": 0.17754730582237244
+      }
+    ],
+    "26": [
+      {
+        "weight_bits": 32,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.125889980699867,
+        "max_kl": 0.00125889980699867,
+        "max_nll_increase": 0.003030061721801758,
+        "max_local_error": 0.0404963381588459,
+        "max_final_hidden_error": 0.020611563697457314
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 32,
+        "status": "retain",
+        "budget_ratio": 0.4966998938471079,
+        "max_kl": 0.004966998938471079,
+        "max_nll_increase": 0.005605459213256836,
+        "max_local_error": 0.09659727662801743,
+        "max_final_hidden_error": 0.04427528381347656
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 8,
+        "status": "retain",
+        "budget_ratio": 0.6412768736481667,
+        "max_kl": 0.0064127687364816666,
+        "max_nll_increase": 0.00899195671081543,
+        "max_local_error": 0.10469212383031845,
+        "max_final_hidden_error": 0.04866177961230278
+      },
+      {
+        "weight_bits": 3,
+        "activation_bits": 8,
+        "status": "defer",
+        "budget_ratio": 2.6462718844413757,
+        "max_kl": 0.026462718844413757,
+        "max_nll_increase": 0.04713749885559082,
+        "max_local_error": 0.21878154575824738,
+        "max_final_hidden_error": 0.10385618358850479
+      },
+      {
+        "weight_bits": 32,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 20.162272453308105,
+        "max_kl": 0.20162272453308105,
+        "max_nll_increase": 0.20289039611816406,
+        "max_local_error": 0.5442041158676147,
+        "max_final_hidden_error": 0.2547895014286041
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 21.324333548545837,
+        "max_kl": 0.21324333548545837,
+        "max_nll_increase": 0.1982269287109375,
+        "max_local_error": 0.5526703596115112,
+        "max_final_hidden_error": 0.25555506348609924
+      }
+    ],
+    "27": [
+      {
+        "weight_bits": 32,
+        "activation_bits": 8,
+        "status": "retest",
+        "budget_ratio": 1.010729093104601,
+        "max_kl": 0.010107290931046009,
+        "max_nll_increase": 0.027394771575927734,
+        "max_local_error": 0.044370245188474655,
+        "max_final_hidden_error": 0.05508162081241608
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 32,
+        "status": "defer",
+        "budget_ratio": 3.5055212676525116,
+        "max_kl": 0.035055212676525116,
+        "max_nll_increase": 0.008942127227783203,
+        "max_local_error": 0.10661844909191132,
+        "max_final_hidden_error": 0.09568758308887482
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 8,
+        "status": "defer",
+        "budget_ratio": 4.333501309156418,
+        "max_kl": 0.04333501309156418,
+        "max_nll_increase": 0.039685964584350586,
+        "max_local_error": 0.11569114774465561,
+        "max_final_hidden_error": 0.1018262431025505
+      },
+      {
+        "weight_bits": 3,
+        "activation_bits": 8,
+        "status": "defer",
+        "budget_ratio": 7.004056870937347,
+        "max_kl": 0.07004056870937347,
+        "max_nll_increase": 0.026302337646484375,
+        "max_local_error": 0.23316286504268646,
+        "max_final_hidden_error": 0.13479985296726227
+      },
+      {
+        "weight_bits": 32,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 52.82723307609558,
+        "max_kl": 0.5282723307609558,
+        "max_nll_increase": 0.5834646224975586,
+        "max_local_error": 0.5271458029747009,
+        "max_final_hidden_error": 0.39346009492874146
+      },
+      {
+        "weight_bits": 4,
+        "activation_bits": 4,
+        "status": "defer",
+        "budget_ratio": 54.976654052734375,
+        "max_kl": 0.5497665405273438,
+        "max_nll_increase": 0.5547223091125488,
+        "max_local_error": 0.5316040515899658,
+        "max_final_hidden_error": 0.40512531995773315
+      }
+    ]
+  },
+  "reference": {
+    "weight_bits": 32,
+    "activation_bits": 32
+  },
+  "deployment_validated": false,
+  "limitations": [
+    "Simulated quantization shortlist only",
+    "Unmeasured layers remain unclassified",
+    "Native precision equivalence, joint layer quality, cost and memory require validation"
+  ]
+}
