@@ -6,3 +6,7 @@ __pycache__/
 models/
 results/
 *.gguf
+
+# Local datasets and generated package metadata
+datasets/
+*.egg-info/
