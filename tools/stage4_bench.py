@@ -40,7 +40,7 @@ def main():
             print(trial,label,rate,flush=True)
     summary={m:statistics.median(r["tokens_per_second"] for r in rows if r["mode"]==m) for m in ("stock","unfused","fused")}
     equal=all(next(r for r in rows if r["trial"]==t and r["mode"]=="unfused")["cases"][i]["text_hex"]==next(r for r in rows if r["trial"]==t and r["mode"]=="fused")["cases"][i]["text_hex"] for t in range(a.repetitions) for i in range(len(prompts)))
-    result={"median_tokens_per_second":summary,"fused_over_unfused":summary["fused"]/summary["unfused"],"fused_over_stock":summary["fused"]/summary["stock"],"generated_text_equal":equal,"layers":layers,"threads":a.threads,"affinity":sorted(os.sched_getaffinity(0)),"binary_sha256":hashlib.sha256(Path(BINARY).read_bytes()).hexdigest(),"rows":rows}
+    result={"median_tokens_per_second":summary,"fused_over_unfused":summary["fused"]/summary["unfused"],"fused_over_stock":summary["fused"]/summary["stock"],"generated_text_equal":None,"generated_text_check":"not evaluated: generation-timing does not emit text","layers":layers,"threads":a.threads,"affinity":sorted(os.sched_getaffinity(0)),"binary_sha256":hashlib.sha256(Path(BINARY).read_bytes()).hexdigest(),"rows":rows}
     (a.results/"report.json").write_text(json.dumps(result,indent=2)+"\n")
     print(json.dumps({k:v for k,v in result.items() if k!="rows"},indent=2))
 if __name__=="__main__":main()
